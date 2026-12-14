@@ -16,6 +16,7 @@ A reprocessed, machine-learning-ready version of the public H.J. Andrews Experim
 |---|---|
 | `data/processed/plant_pollinator_events.csv` | Full event stream, 20,025 rows × 21 columns, including the `split` label |
 | `data/processed/events_train.csv`, `events_val.csv`, `events_test.csv` | Day-aligned chronological partitions (20 columns each) |
+| `data/processed/plant_pollinator_negative_events.csv` | Structural negatives: 1,389 watch sessions (2014 onward) with at least one minute without a recorded interaction; 615 had no interaction at all |
 | `notebooks/plant_pollinator_pipeline.ipynb` | Reproduces everything from the two raw files: processing (Algorithms 1–8), technical validation, and the TGN benchmark |
 | `results/` | Validation results (overdispersion test, bootstrap of p̂, drift and species turnover on this split), TGN results, and test-set predictions |
 | `figures/` | Figures 1–3 of the paper |
