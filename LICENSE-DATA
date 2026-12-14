@@ -1,0 +1,10 @@
+The data files in data/, results/ and figures/ are licensed under the
+Creative Commons Attribution 4.0 International licence (CC BY 4.0):
+https://creativecommons.org/licenses/by/4.0/
+
+They are derived from: H.J. Andrews Experimental Forest LTER, J.A. Jones,
+R.A. Hutchinson and V.W. Pfeiffer. Plant-pollinator interactions in Willamette
+National Forest meadows. Environmental Data Initiative, data package
+knb-lter-and.5216, licensed under CC BY 4.0. Changes: the raw records were
+reprocessed into a detection-bias-corrected, weighted temporal event stream
+as described in the accompanying paper and notebook.

@@ -1,0 +1,9 @@
+test_negatives,metric,TGN_mean,TGN_sd,Popularity,EdgeBank
+random,AP,0.9502,0.0036,0.9147,0.7615
+random,AUC,0.9471,0.009,0.8927,0.8132
+historical,AP,0.8281,0.0196,0.7693,0.4526
+historical,AUC,0.8475,0.0035,0.7412,0.3922
+random_transductive,AP,0.9776,0.0016,0.982,0.8447
+random_transductive,AUC,0.9769,0.0036,0.9828,0.8966
+random_inductive,AP,0.858,0.0148,0.6655,0.5834
+random_inductive,AUC,0.8775,0.0259,0.6754,0.6198

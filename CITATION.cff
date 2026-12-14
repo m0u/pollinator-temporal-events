@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below, together with the raw data package knb-lter-and.5216."
+title: "A Detection-Bias-Corrected Temporal Event-Stream Dataset for Dynamic Plant-Pollinator Link Prediction"
+type: dataset
+authors:
+  - family-names: Ghosh
+    given-names: Moumita
+    affiliation: "University of Kalyani"
+  - family-names: Mukhopadhyay
+    given-names: Anirban
+    affiliation: "University of Kalyani"
+    email: anirban@klyuniv.ac.in
+license: CC-BY-4.0
+keywords:
+  - temporal graph learning
+  - dynamic link prediction
+  - plant-pollinator networks
+  - N-mixture model
+  - detection bias
+references:
+  - type: dataset
+    title: "Plant-pollinator interactions in Willamette National Forest meadows"
+    authors:
+      - name: "H.J. Andrews Experimental Forest LTER"
+      - family-names: Jones
+        given-names: J.A.
+      - family-names: Hutchinson
+        given-names: R.A.
+      - family-names: Pfeiffer
+        given-names: V.W.
+    publisher:
+      name: "Environmental Data Initiative"
+    identifiers:
+      - type: other
+        value: "knb-lter-and.5216"

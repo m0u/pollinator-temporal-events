@@ -1,0 +1,94 @@
+{
+  "ks": [
+    {
+      "boundary": "train/val",
+      "quantity": "c",
+      "D": 0.1594,
+      "p_value": 8.850356032835322e-43,
+      "median_a": 0.13999924440816508,
+      "median_b": 0.2117931980621336
+    },
+    {
+      "boundary": "train/val",
+      "quantity": "log1p_NO_INT",
+      "D": 0.173,
+      "p_value": 2.323329569671413e-50,
+      "median_a": 1.0986122886681098,
+      "median_b": 1.3862943611198906
+    },
+    {
+      "boundary": "train/val",
+      "quantity": "survey_day_gap",
+      "D": 0.1847,
+      "p_value": 0.5415633273559709,
+      "median_a": 1.0,
+      "median_b": 2.0
+    },
+    {
+      "boundary": "val/test",
+      "quantity": "c",
+      "D": 0.0448,
+      "p_value": 0.032449147759842284,
+      "median_a": 0.2117931980621336,
+      "median_b": 0.2083504824243756
+    },
+    {
+      "boundary": "val/test",
+      "quantity": "log1p_NO_INT",
+      "D": 0.0665,
+      "p_value": 0.0002388788293455567,
+      "median_a": 1.3862943611198906,
+      "median_b": 1.6094379124341003
+    },
+    {
+      "boundary": "val/test",
+      "quantity": "survey_day_gap",
+      "D": 0.154,
+      "p_value": 0.9051717047109925,
+      "median_a": 2.0,
+      "median_b": 1.0
+    },
+    {
+      "boundary": "train/test",
+      "quantity": "c",
+      "D": 0.161,
+      "p_value": 4.003726008305319e-39,
+      "median_a": 0.13999924440816508,
+      "median_b": 0.2083504824243756
+    },
+    {
+      "boundary": "train/test",
+      "quantity": "log1p_NO_INT",
+      "D": 0.224,
+      "p_value": 1.0585008231706606e-75,
+      "median_a": 1.0986122886681098,
+      "median_b": 1.6094379124341003
+    },
+    {
+      "boundary": "train/test",
+      "quantity": "survey_day_gap",
+      "D": 0.1028,
+      "p_value": 0.9422954032644638,
+      "median_a": 1.0,
+      "median_b": 1.0
+    }
+  ],
+  "chisq": {
+    "plant_id": {
+      "species_tested": 109,
+      "chi2": 3247.9,
+      "df": 216,
+      "p_value": 0.0,
+      "cramers_v": 0.285,
+      "share_expected_below_5": 0.37
+    },
+    "pollinator_id": {
+      "species_tested": 298,
+      "chi2": 7399.9,
+      "df": 594,
+      "p_value": 0.0,
+      "cramers_v": 0.44,
+      "share_expected_below_5": 0.572
+    }
+  }
+}
